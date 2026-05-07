@@ -1,0 +1,33 @@
+# Môi trường và Cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
+env/
+.vscode/
+
+# Thư mục dữ liệu và mô hình lớn
+checkpoints/
+checkpoints.zip
+vector_db/
+data/
+data.zip
+Final_NLP.zip
+
+# File tạm (sinh ra trong quá trình dev)
+temp_output.txt
+temp_sample_report.txt
+generate_notebooks.py
+generate_pptx.py
+New Text Document.txt
+Dự án cuối kỳ môn Nhập môn Xử lý ngôn ngữ tự nhiên.docx
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Báo cáo và Slides
+Bao_Cao_Cuoi_Ky.md
+Slide_Thuyet_Trinh.md
+Thuyet_Trinh_Cuoi_Ky.pptx
